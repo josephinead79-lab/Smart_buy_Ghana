@@ -347,7 +347,9 @@ section {
 
 .product-card {
   text-align: center;
-  width: 220px;;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 15px;
   border: 1px solid #e5e5e5;
   border-radius: 12px;
@@ -389,10 +391,25 @@ section {
   }
 
   .product-card {
-    padding: 10px;
-  }
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px;
+  overflow: hidden;
+}
 
-  .product-info h3 {
+ .product-image {
+  height: 140px;
+}
+
+.product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-info h3 {
   font-size: 0.95rem;
   line-height: 1.3;
   margin: 8px 0 4px;
@@ -403,8 +420,4 @@ section {
   font-size: 0.85rem;
   margin: 0;
 }
-
-  .product-image {
-    height: 150px;
-  }
 }
