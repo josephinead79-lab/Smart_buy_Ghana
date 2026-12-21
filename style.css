@@ -381,10 +381,14 @@ section {
   }
 
   .banner-image img {
-    height: 170px;
-    max-width: 150px;
-  }
-
+  width: 100%;
+  max-width: 150px;
+  height: 170px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 15px;
+}
+  
   .products-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
